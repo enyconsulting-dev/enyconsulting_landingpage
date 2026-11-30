@@ -108,6 +108,13 @@ const Footer = () => {
                         <span className="footer-copy">
                             &copy; {new Date().getFullYear()} ENY Consulting Inc. All rights reserved.
                         </span>
+                        <nav className="footer-policy-links" aria-label="Legal policies">
+                            <Link className="footer-legal-link" to="/privacy-policy">Privacy Policy</Link>
+                            <span className="footer-legal-sep" aria-hidden="true">|</span>
+                            <Link className="footer-legal-link" to="/terms-of-use">Terms of Use</Link>
+                            <span className="footer-legal-sep" aria-hidden="true">|</span>
+                            <Link className="footer-legal-link" to="/refund-policy">Refund Policy</Link>
+                        </nav>
                     </div>
                 </div>
             </div>

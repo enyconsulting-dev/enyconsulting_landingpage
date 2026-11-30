@@ -12,6 +12,7 @@ import BrandsPage from './pages/BrandsPage'
 import MediaPage from './pages/MediaPage'
 import ContactPage from './pages/ContactPage'
 import CareersPage from './pages/CareersPage'
+import { PrivacyPolicyPage, TermsOfUsePage, RefundPolicyPage } from './pages/PolicyPages'
 import { SITE_NAME } from './config/site'
 import { PAGE_METADATA, SITE_URL } from './config/pageMetadata'
 
@@ -97,6 +98,9 @@ function App() {
                 <Route path="/media" element={<MediaPage />} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/careers" element={<CareersPage />} />
+                <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+                <Route path="/terms-of-use" element={<TermsOfUsePage />} />
+                <Route path="/refund-policy" element={<RefundPolicyPage />} />
                 <Route path="/capabilities" element={<Navigate to="/services" replace />} />
                 <Route path="/resources" element={<Navigate to="/media" replace />} />
                 <Route path="/platforms" element={<Navigate to="/brands" replace />} />

@@ -101,7 +101,15 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
+    gap: var(--spacing-md);
+}
+
+.footer-policy-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     gap: var(--spacing-sm);
+    width: 100%;
 }
 
 .footer-legal-sep {
@@ -184,5 +192,10 @@
 
     .footer-legal {
         flex-direction: column;
+    }
+
+    .footer-policy-links {
+        flex-wrap: wrap;
+        row-gap: 0.25rem;
     }
 }

@@ -56,4 +56,19 @@ export const PAGE_METADATA = {
         description:
             'Explore career opportunities with ENY Consulting or contact our team to express interest in future roles.',
     },
+    '/privacy-policy': {
+        title: 'Privacy Policy | ENY Consulting',
+        description:
+            'Read ENY Consulting’s privacy practices, data rights, security commitments, and contact information.',
+    },
+    '/terms-of-use': {
+        title: 'Terms of Use | ENY Consulting',
+        description:
+            'Review the terms governing use of the ENY Consulting website and services.',
+    },
+    '/refund-policy': {
+        title: 'Refund Policy | ENY Consulting',
+        description:
+            'Review eligibility, request requirements, processing timelines, and contact details for ENY Consulting refunds.',
+    },
 }
